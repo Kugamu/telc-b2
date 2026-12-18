@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><title>Тренажер telc B2</title>
+<meta name="claude:search" content="Тренажер для письмового іспиту telc Deutsch B2 українською. План на 21 день, листи з таймером і перевіркою, граматика, Sprachbausteine, Lesen, Hören з озвученням і картки слів. Жовто-графітова сторінка з розділами, схожа на зошит для підготовки до іспиту. German B2 exam practice, Schreiben trainer, flashcards.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="telc B2"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#20201d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1b19);--ink:light-dark(#20201d,#f3f1e8);--soft:light-dark(#f3f2ec,#2a2a27);--line:light-dark(#bdbbb0,#56554e);--mut:light-dark(#5c5b54,#b9b7ab);--y:#ffd21f;--red:light-dark(#c01830,#ff8592);--ok:light-dark(#176b3a,#7fd6a0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+header,nav,main,footer{padding-inline:max(16px,calc(50vw - 540px))}
+header{background:var(--y);color:#20201d;padding-block:28px 24px}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:0 0 8px;font-weight:800}
+h2{font-size:clamp(25px,4vw,34px);line-height:1.15;margin:0 0 10px;font-weight:800}h3{font-size:19px;margin:28px 0 8px}
+p{max-width:68ch;margin:0 0 12px}
+.bar{display:flex;gap:4px;margin:20px 0 6px}.bar a{background:#20201d;color:#fff;text-decoration:none;padding:12px 10px;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.bar b{font-size:clamp(22px,5vw,40px);line-height:1}.bar span{font-size:13px;line-height:1.25;overflow-wrap:anywhere}
+.need{width:60%;border-top:5px solid #c01830;padding-top:4px;font-weight:600;font-size:14px}
+nav{background:#20201d;display:flex;overflow-x:auto;position:sticky;top:0;z-index:2}
+nav a{color:#fff;text-decoration:none;padding:12px 13px;white-space:nowrap;flex:none}nav a.on{background:var(--y);color:#20201d;font-weight:600}
+main{padding-block:32px 56px}section[hidden]{display:none}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 18px;border:2px solid var(--ink);background:none;border-radius:4px;cursor:pointer;font-weight:600}
+button.p{background:var(--y);color:#20201d;border-color:var(--y)}button:disabled{opacity:.5}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+select,input[type=date]{min-height:44px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:6px 10px;max-width:100%}
+textarea{width:100%;min-height:340px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:14px;line-height:1.6;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.day{display:grid;grid-template-columns:32px 1fr auto;gap:12px;padding:12px 0;border-top:1px solid var(--line);align-items:start}
+.day input{width:24px;height:24px;margin:2px 0;accent-color:#20201d}.day p{margin:0;color:var(--mut)}.day.now{background:var(--y);color:#20201d;padding-inline:12px}.day.now p{color:#20201d}.day.done{opacity:.6}
+.day a,main p a{color:inherit;font-weight:600}.day a{padding:8px 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.ad{background:var(--soft);padding:18px 20px}.ad ul{margin:8px 0 0;padding-left:20px}
+.steps{display:flex;gap:4px;margin:14px 0}.steps div{background:var(--soft);padding:12px;font-size:14px}.steps b{display:block;font-size:22px}
+.txt{white-space:pre-wrap;max-width:72ch;background:var(--soft);padding:18px 20px;margin:12px 0}.txt i{font-style:normal;font-weight:800;background:var(--y);color:#20201d;padding:0 6px;border-radius:3px}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:13px 0;font-weight:600;min-height:44px}details>div{padding-bottom:20px}
+.q{padding:12px 0;border-top:1px solid var(--line)}.q>div:first-child{max-width:72ch}.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.opts label{border:1px solid var(--line);border-radius:4px;padding:9px 14px;cursor:pointer;min-height:44px}.opts label:has(:checked){background:var(--ink);color:var(--bg)}.opts input{margin:0 8px 0 0;accent-color:var(--y)}
+.why{margin-top:8px;font-size:15px}.ok{color:var(--ok);font-weight:600}.no{color:var(--red);font-weight:600}
+.score{font-size:24px;font-weight:800}.small{font-size:14px;color:var(--mut)}
+.bad{color:var(--red);text-decoration:line-through}
+.gr{border-top:1px solid var(--line);padding:16px 0}.gr h3{margin:0 0 4px}.gr p{margin:0 0 4px}
+.model{display:grid;grid-template-columns:90px 1fr;gap:6px 16px;max-width:780px}.model dt{color:var(--mut);font-size:14px;padding-top:2px}.model dd{margin:0;white-space:pre-line}
+.card{width:100%;min-height:210px;background:var(--y);color:#20201d;border:0;font-size:clamp(22px,5vw,36px);line-height:1.2;padding:24px;overflow-wrap:anywhere}.card small{display:block;font-size:15px;font-weight:400;margin-top:14px}
+#ai{white-space:pre-wrap}#clock{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums}
+ul.ch{list-style:none;padding:0}ul.ch label{display:flex;gap:10px;padding:6px 0}ul.ch input{width:20px;height:20px;flex:none;accent-color:#c9a300}
+footer{background:var(--soft);padding-block:20px;font-size:14px}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}.steps{flex-direction:column}.steps div{width:auto!important}.model{grid-template-columns:1fr}.day{grid-template-columns:28px 1fr}.day a{grid-column:2}.bar a{padding:10px 8px;min-height:150px}.bar span{writing-mode:vertical-rl;transform:rotate(180deg);align-self:flex-start}}
+
+/* застосунок: вкладки внизу на телефоні, бічна панель на iPad */
+button,a,label,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}body{-webkit-text-size-adjust:100%}
+header,main,footer{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+header{padding-top:calc(24px + env(safe-area-inset-top))}html{scroll-padding-top:calc(16px + env(safe-area-inset-top))}
+body:not([data-v=start]) header,body:not([data-v=start]) footer{display:none}body:not([data-v=start]) main{padding-top:calc(24px + env(safe-area-inset-top))}
+nav{position:fixed;inset:auto 0 0 0;top:auto;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}nav a{padding:15px 14px}
+body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top);background:#20201d;z-index:3}
+@media(min-width:700px){body{padding:0 0 0 calc(190px + env(safe-area-inset-left))}nav{inset:0 auto 0 0;width:calc(190px + env(safe-area-inset-left));flex-direction:column;overflow:hidden auto;padding:calc(20px + env(safe-area-inset-top)) 0 20px env(safe-area-inset-left)}nav a{padding:14px 18px}header,main,footer{padding-inline:clamp(24px,4vw,56px)}main>section{max-width:980px}}
+@media(min-width:641px){.steps div{flex:1 1 auto;min-width:112px}}@media(min-width:641px) and (max-width:1000px){.bar a{min-height:150px}.bar span{writing-mode:vertical-rl;transform:rotate(180deg);align-self:flex-start}}
+#code{min-height:110px;font-size:16px}
+</style></head><body>
+<header><h1>telc Deutsch B2: письмовий іспит</h1><p>140 хвилин, 225 балів. Щоб скласти, треба 135. Найбільше важать читання й аудіювання, а лист дає 45 балів за пів години.</p>
+<div class="bar" id="bar"></div><div class="need">135 балів, прохідний мінімум 60 %</div></header>
+<nav id="nav" aria-label="Розділи"></nav>
+<main>
+<section id="p-start"><h2>План на 21 день</h2><p>Розраховано на 60–90 хвилин щодня. Жовтим позначено наступний крок.</p>
+<div class="row"><label for="date">Дата іспиту</label><input type="date" id="date"><strong id="pace"></strong></div><div id="inst" class="ad"><b>Додай на головний екран</b><p>iPhone та iPad: у Safari натисни «Поділитися», далі «На початковий екран». Android: у Chrome меню, далі «Встановити застосунок» або «Додати на головний екран». Після першого відкриття з інтернетом усе працює офлайн.</p></div><div id="plan"></div>
+<details><summary>Перенести прогрес на інший пристрій</summary><div><p>Телефон та iPad зберігають прогрес окремо. Створи код тут, надішли його собі та встав на іншому пристрої. Код замінить прогрес, який там є.</p><textarea id="code" aria-label="Код прогресу" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea><div class="row"><button id="exp">Створити код</button><button id="imp">Завантажити з коду</button><span id="cmsg" role="status"></span></div></div></details>
+<h3>Як розподілити час</h3><p>Перший блок, 90 хвилин: Lesen і Sprachbausteine разом, порядок обираєш ти. Орієнтир: Teil 1 – 15 хв, Teil 2 – 20, Teil 3 – 20, Sprachbausteine – 20, перенесення в Antwortbogen – 10, запас – 5. Далі Hören, близько 20 хвилин, кожен текст звучить один раз. Наприкінці Schreiben, 30 хвилин.</p>
+<p>Sprachbausteine дають лише 30 балів, а Lesen 75. Якщо бракує часу, спершу роби Lesen. Порожніх клітинок не лишай: за неправильну відповідь бали не віднімають.</p></section>
+
+<section id="p-schreiben" hidden><h2>Schreiben: 30 хвилин, щонайменше 150 слів</h2><p>Дають два завдання, обираєш одне: зазвичай це запит або скарга. З чотирьох пунктів розкрий три, або два й один власний. На кожен пункт потрібно більше ніж одне речення.</p>
+<div class="steps"><div style="width:14%"><b>3 хв</b>обрати й підкреслити</div><div style="width:16%"><b>4 хв</b>ключові слова, порядок пунктів</div><div style="width:53%"><b>18 хв</b>писати одразу начисто, без чернетки</div><div style="width:17%"><b>5 хв</b>перевірити</div></div>
+<h3>Тренування</h3><div class="row"><label for="task">Завдання</label><select id="task"></select></div>
+<div class="two"><div><div class="ad" id="ad"></div></div><div id="brief"></div></div>
+<div class="row"><span id="clock">30:00</span><button class="p" id="go">Старт</button><button id="rst">Скинути</button><strong id="wc"></strong></div>
+<textarea id="essay" lang="de" spellcheck="false" aria-label="Твій лист" placeholder="Betreff: …"></textarea>
+<div class="row"><button class="p" id="check">Скопіювати лист із запитом на оцінку</button><button id="copy">Скопіювати лист</button></div><div id="ai" class="txt" hidden></div>
+<div class="two"><div><h3>Перевірка за 5 хвилин</h3><ul class="ch" id="chk"></ul></div><div><h3>Як ставлять бали</h3><p>Три критерії: виконання завдання, побудова тексту, правильність мови. Кожен оцінюють від A до D. A дає 15 балів, B 9, C 3, D 0.</p><p>Найгірша помилка – лист не за темою: тоді весь текст отримує 0. Тому не вставляй вивчений лист, який не відповідає ситуації.</p></div></div>
+<h3>Зразок до цього завдання</h3><div id="model"></div>
+<h3>Фрази</h3><div id="phr"></div></section>
+
+<section id="p-grammatik" hidden><h2>Граматика, яка дає бали</h2><p>Десять тем, що потрібні і в Sprachbausteine, і в листі. Закреслено типову помилку.</p><div id="gram"></div><h3>Тест на 24 речення</h3><div id="q-g"></div></section>
+<section id="p-sprachbausteine" hidden><h2>Sprachbausteine</h2><p>Teil 1 перевіряє граматику, Teil 2 слова. Спочатку прочитай увесь текст. Потім дивись на місце дієслова, прийменник поруч і відмінок після пропуску.</p><div id="q-sb"></div></section>
+<section id="p-lesen" hidden><h2>Lesen</h2><p>Teil 1: спершу заголовки, потім швидко тексти. Teil 2: шукай доказ у тексті, стеж за запереченнями. Teil 3: усі умови ситуації мають збігтися, інакше x. Тексти тут коротші, ніж на іспиті.</p><div id="q-l"></div></section>
+<section id="p-hoeren" hidden><h2>Hören</h2><p>Прочитай твердження, підкресли ключові слова й слухай один раз. Не встиг – став здогад і йди далі. Текст відкриється після перевірки.</p><p class="small">Читає синтезований голос, тому для живої вимови й акцентів слухай також офіційне аудіо telc і радіо.</p><div id="q-h"></div></section>
+<section id="p-wortschatz" hidden><h2>Слова для іспиту</h2><p>Спершу пригадай переклад уголос, тоді переверни. Невідомі картки повертаються.</p><div id="wc2" class="small"></div><button class="card" id="card"></button><div class="row"><button id="wno">Ще не знаю</button><button class="p" id="wyes">Знаю</button><button id="wrev">Змінити напрям</button><button id="wres">Почати знову</button></div><details><summary>Увесь список</summary><div id="wl"></div></details></section>
+</main>
+<footer>Формат і бали звірено з Übungstest 1 (2019 і 2011) та порадами telc; бали A–D за лист узято з видання 2011 року. Усі вправи вигадані для тренування, це не офіційні завдання. Прогрес зберігається лише на цьому пристрої.</footer>
+<script src="data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), K="telcb2";
+let S={}; try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const boot=d=>{ if(d&&d.S)S=d.S;
+S={plan:{},ans:{},done:{},essay:{},know:{},task:0,chk:{},date:"",rev:false,left:1800,end:0,...S};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+window.claude?.hot?.snapshot?.(()=>({S}));
+// розділи
+const P=[["start","План"],["schreiben","Schreiben"],["grammatik","Граматика"],["sprachbausteine","Sprachbausteine"],["lesen","Lesen"],["hoeren","Hören"],["wortschatz","Слова"]];
+$("nav").innerHTML=P.map(([a,b])=>`<a href="#${a}">${b}</a>`).join("");
+$("bar").innerHTML=[["lesen","Lesen",75],["sprachbausteine","Sprachbausteine",30],["hoeren","Hören",75],["schreiben","Schreiben",45]].map(([a,b,c])=>`<a href="#${a}" style="flex:${c} 1 0"><b>${c}</b><span>${b}</span></a>`).join("");
+const route=e=>{const h=P.some(p=>p[0]===location.hash.slice(1))?location.hash.slice(1):"start";stopAudio();
+ P.forEach(([p],i)=>{$("p-"+p).hidden=p!==h;$("nav").children[i].classList.toggle("on",p===h)});
+ document.body.dataset.v=h;$("nav").querySelector(".on").scrollIntoView({block:"nearest",inline:"center"});if(e)scrollTo(0,0)};
+// план
+const drawPlan=()=>{const now=PLAN.findIndex((_,i)=>!S.plan[i]);
+ $("plan").innerHTML=PLAN.map(([a,b,c],i)=>`<div class="day ${S.plan[i]?"done":i===now?"now":""}"><input type="checkbox" id="d${i}" ${S.plan[i]?"checked":""}><label for="d${i}"><b>День ${i+1}. ${a}</b><p>${b}</p></label>${c==="start"?"":`<a href="#${c}">Відкрити</a>`}</div>`).join("");
+ const left=PLAN.filter((_,i)=>!S.plan[i]).length;let t=`Лишилося кроків: ${left}`;
+ if(S.date){const [y,m,d]=S.date.split("-").map(Number),n=new Date(),k=Math.round((new Date(y,m-1,d)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+  t=k<0?"Ця дата вже минула":k===0?"Іспит сьогодні. Успіху!":`Днів до іспиту: ${k}. `+(left>k?`Роби до ${Math.ceil(left/k)} кроків на день.`:`Встигаєш, запас днів: ${k-left}.`)}
+ $("pace").textContent=t};
+$("plan").onchange=e=>{S.plan[e.target.id.slice(1)]=e.target.checked;save();drawPlan()};
+$("date").value=S.date;$("date").onchange=e=>{S.date=e.target.value;save();drawPlan()};
+// вправи
+const ansOf=(q,i)=>{const it=q.items[i];return it[1]?String(it[2]):it[2]};
+const quiz=(q,open)=>{const A=S.ans[q.id]||{},done=S.done[q.id],first=q.first||1;
+ const ok=q.items.filter((_,i)=>A[i]===ansOf(q,i)).length;
+ const body=q.items.map((it,i)=>{const id=`${q.id}-${i}`,o=it[1];
+  const ctl=o?`<div class="opts" role="radiogroup" aria-label="Завдання ${first+i}">${o.map((x,j)=>`<label><input type="radio" name="${id}" value="${j}" ${A[i]===String(j)?"checked":""} ${done?"disabled":""}>${x}</label>`).join("")}</div>`
+   :`<div class="opts"><select name="${id}" aria-label="Завдання ${first+i}" ${done?"disabled":""}><option value="">обери</option>${(q.bank||q.opts).map(x=>`<option ${A[i]===x?"selected":""}>${x}</option>`).join("")}</select></div>`;
+  const r=A[i]===ansOf(q,i);
+  return `<div class="q"><div><b>${first+i}</b> ${it[0].replace("___","<b>____</b>")}</div>${ctl}${done?`<div class="why"><span class="${r?"ok":"no"}">${r?"Правильно.":"Правильно було: "+(o?o[it[2]]:it[2])+"."}</span> ${it[3]}</div>`:""}</div>`}).join("");
+ return `<details data-q="${q.id}" ${open?"open":""}><summary>${q.title}${q.min?`, ${q.min} хв`:""}${done?`, результат ${ok} із ${q.items.length}`:""}</summary><div>
+ ${q.note?`<p>${q.note}</p>`:""}${q.audio?`<div class="row"><button class="p" data-play="${q.id}">Слухати</button><button data-stop>Зупинити</button><span class="small" id="au-${q.id}" role="status"></span></div>`:""}
+ ${q.head?`<h3>${q.head}</h3>`:""}${q.list?`<div class="txt">${q.list.map(x=>`<b>${x[0]}</b>${x.slice(1)}`).join("\n")}</div>`:""}
+ ${q.text?`<div class="txt" lang="de">${q.text.replace(/\[(\d+)\]/g,"<i>$1</i>")}</div>`:""}${q.bank?`<p><b>Слова:</b> ${q.bank.join(", ")}</p>`:""}
+ ${body}<div class="row">${done?`<span class="score">${ok} із ${q.items.length}${q.id==="g1"?"":`, ${ok*q.pts} б. з ${q.items.length*q.pts}`}</span><button data-again="${q.id}">Ще раз</button>`:`<button class="p" data-done="${q.id}">Перевірити</button>`}</div>
+ ${q.audio&&done?`<h3>Текст аудіо</h3><div class="txt" lang="de">${q.audio.join("\n\n")}</div>`:""}</div></details>`};
+const SETS=[[[GQUIZ],"q-g"],[SB,"q-sb"],[LESEN,"q-l"],[HOEREN,"q-h"]],ALL=SETS.flatMap(s=>s[0]);
+const redraw=q=>{const el=document.querySelector(`[data-q="${q.id}"]`);el.outerHTML=quiz(q,true)};
+SETS.forEach(([a,h])=>{$(h).innerHTML=a.map((q,i)=>quiz(q,i===0)).join("");
+ $(h).onchange=e=>{const [id,i]=e.target.name.split("-");(S.ans[id]??={})[i]=e.target.value;save()};
+ $(h).onclick=e=>{const b=e.target.closest("button");if(!b)return;const g=id=>ALL.find(q=>q.id===id),D=b.dataset;
+  if(D.done){stopAudio();S.done[D.done]=1;save();redraw(g(D.done));document.querySelector(`[data-q="${D.done}"]`).scrollIntoView()}
+  if(D.again){delete S.done[D.again];delete S.ans[D.again];save();redraw(g(D.again));document.querySelector(`[data-q="${D.again}"]`).scrollIntoView()}
+  if(D.play)play(g(D.play));if("stop" in D)stopAudio()}});
+// озвучення
+let tts=null,run=0;try{speechSynthesis.getVoices()}catch(e){}
+function stopAudio(){run++;try{tts?.stop()}catch(e){}try{speechSynthesis.cancel()}catch(e){}}
+async function play(q){stopAudio();const me=run,say=t=>{const x=$("au-"+q.id);if(x)x.textContent=t};say("Готую голос…");
+ const V=["buttery","glassy"];
+ if(tts){try{say("Звучить");await tts.speak(q.audio.map((text,i)=>({text,voice:V[i%2]})),{language:"de",rate:1});if(me===run)say("Кінець. Постав усі відповіді.");return}catch(e){if(me!==run){say("Зупинено");return}}}
+ if(!("speechSynthesis" in window)){say("Тут немає озвучення. Відкрий сторінку в Chrome або Edge.");return}
+ const all=speechSynthesis.getVoices().filter(v=>/^de/i.test(v.lang)),good=all.filter(v=>!/Eddy|Flo\b|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley/i.test(v.name)),vs=(good.length?good:all).sort((a,b)=>/premium|enhanced|erweitert|siri/i.test(b.name)-/premium|enhanced|erweitert|siri/i.test(a.name)).slice(0,2);say(vs.length?"Звучить":"Німецького голосу не знайдено, вимова може бути неточною");
+ q.audio.forEach((t,i)=>t.match(/[^.!?]+[.!?]+/g).forEach((s,j,a)=>{const u=new SpeechSynthesisUtterance(s);u.lang="de-DE";if(vs.length)u.voice=vs[i%vs.length];
+  if(i===q.audio.length-1&&j===a.length-1)u.onend=()=>{if(me===run)say("Кінець. Постав усі відповіді.")};u.onerror=()=>{if(me===run)say("Озвучення не спрацювало.")};speechSynthesis.speak(u)}))}
+// граматика
+$("gram").innerHTML=GRAM.map(g=>`<div class="gr"><h3>${g[0]}</h3><p>${g[1]}</p><p lang="de">${g[2]}</p><p class="bad" lang="de">${g[3]}</p></div>`).join("");
+// письмо
+$("task").innerHTML=TASKS.map((t,i)=>`<option value="${i}">${i+1}. ${t.t}</option>`).join("");
+const words=s=>(s.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu)||[]).length;
+const count=()=>{const n=words($("essay").value);$("wc").textContent=`Слів: ${n}`+(n<150?`, ще ${150-n} до мінімуму`:n<=200?", обсяг добрий":", можна зупинитися й перевіряти")};
+const drawTask=()=>{const t=TASKS[S.task];$("task").value=S.task;
+ $("ad").innerHTML=`<b>${t.ad}</b><ul>${t.lines.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+ $("brief").innerHTML=`<p lang="de">${t.sit}</p><p lang="de">Behandeln Sie drei der folgenden Punkte oder zwei davon und einen weiteren Aspekt Ihrer Wahl:</p><ul>${t.lp.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+ $("essay").value=S.essay[S.task]||"";count();$("ai").hidden=true;
+ const m=t.m,src=m||TASKS[/Скарга/.test(t.t)?1:0].m;
+ $("model").innerHTML=`<details><summary>${m?"Показати зразок (спершу напиши свій)":"Окремого зразка немає. Показати лист того самого типу"}</summary><dl class="model" lang="de">${src.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></details>`};
+$("task").onchange=e=>{S.task=+e.target.value;save();drawTask()};
+$("essay").oninput=e=>{S.essay[S.task]=e.target.value;save();count()};
+const CH=["Є Betreff, Anrede, вступ, кінець і Grußformel","Три пункти, кожен щонайменше у двох реченнях","Після Anrede з комою перше слово з малої літери","Sie, Ihnen, Ihr скрізь із великої","Дієслово: друге в головному, останнє в підрядному","Усі іменники з великої, перед dass і weil кома","Є 4–5 різних зв’язок: da, obwohl, außerdem, sodass","Є Konjunktiv II: könnten, wäre, hätte"];
+$("chk").innerHTML=CH.map((c,i)=>`<li><label><input type="checkbox" id="c${i}" ${S.chk[i]?"checked":""}>${c}</label></li>`).join("");$("chk").onchange=e=>{S.chk[e.target.id.slice(1)]=e.target.checked;save()};
+$("phr").innerHTML=PHRASES.map(([a,b],i)=>`<details ${i?"":"open"}><summary>${a}</summary><div lang="de">${b.map(x=>`<p>${x}</p>`).join("")}</div></details>`).join("");
+// таймер
+const tick=()=>{let l=S.end?Math.max(0,Math.round((S.end-Date.now())/1000)):S.left;if(S.end&&!l){S.end=0;S.left=0;save()}
+ $("clock").textContent=`${String(l/60|0).padStart(2,"0")}:${String(l%60).padStart(2,"0")}`;$("clock").style.color=l<=300?"var(--red)":"";$("go").textContent=S.end?"Пауза":l?"Старт":"Час вийшов";$("go").disabled=!l};
+$("go").onclick=()=>{if(S.end){S.left=Math.max(0,Math.round((S.end-Date.now())/1000));S.end=0}else S.end=Date.now()+S.left*1000;save();tick()};
+$("rst").onclick=()=>{S.end=0;S.left=1800;save();tick()};setInterval(tick,500);
+$("copy").onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText($("essay").value);b.textContent="Скопійовано"}catch(x){$("essay").select();b.textContent="Виділено, натисни Ctrl+C"}setTimeout(()=>b.textContent="Скопіювати лист",2500)};
+$("check").onclick=async()=>{const o=$("ai"),b=$("check"),txt=$("essay").value.trim(),t=TASKS[S.task];o.hidden=false;
+ if(words(txt)<30){o.textContent="Напиши спершу хоча б кілька речень.";return}
+ const ask=`Оціни мій лист як екзаменатор telc Deutsch B2. Відповідай українською.
+Критерії: Aufgabenbewältigung, Kommunikative Gestaltung, Formale Richtigkeit. За кожен A=15, B=9, C=3, D=0. Якщо лист не за темою, усе 0.
+Дай бали з коротким поясненням, виправ усі справжні помилки з правилом, покращ три речення до рівня B2 і скажи, що тренувати.
+
+Завдання: ${t.ad}. ${t.lines.join("; ")}. ${t.sit}
+Leitpunkte: ${t.lp.join(" ")}
+
+Мій лист:
+${txt}`;
+ try{await navigator.clipboard.writeText(ask);o.textContent="Скопійовано. Відкрий Claude і встав у чат: лист піде туди разом із завданням та критеріями."}catch(e){o.textContent="Не вдалося скопіювати. Виділи цей текст вручну:\n\n"+ask}};
+// картки
+let cur=0,flip=false;const left=()=>WORDS.map((_,i)=>i).filter(i=>!S.know[WORDS[i][0]]);
+const next=()=>{const l=left();flip=false;if(l.length){const o=l.length>1?l.filter(i=>i!==cur):l;cur=o[Math.random()*o.length|0]}drawCard()};
+const drawCard=()=>{const l=left(),c=$("card");$("wc2").textContent=`Вивчено ${WORDS.length-l.length} із ${WORDS.length}`;$("wno").disabled=$("wyes").disabled=!l.length;
+ if(!l.length){c.textContent="Усі слова вивчено";return}const w=WORDS[cur],a=S.rev?[w[1],w[0]]:w;c.textContent=flip?a[1]:a[0];const s=document.createElement("small");s.textContent=flip?a[0]:"Натисни, щоб перевернути";c.append(s)};
+$("card").onclick=()=>{flip=!flip;drawCard()};$("wno").onclick=next;$("wyes").onclick=()=>{S.know[WORDS[cur][0]]=1;save();next()};
+$("wrev").onclick=()=>{S.rev=!S.rev;save();flip=false;drawCard()};$("wres").onclick=()=>{S.know={};save();next()};
+$("wl").innerHTML=WORDS.map(w=>`<p><b lang="de">${w[0]}</b> – ${w[1]}</p>`).join("");
+$("inst").hidden=navigator.standalone||matchMedia("(display-mode:standalone)").matches;
+$("exp").onclick=async()=>{const c=$("code");c.value="B2:"+btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify({...S,end:0}))));c.select();try{await navigator.clipboard.writeText(c.value);$("cmsg").textContent="Код скопійовано"}catch(e){$("cmsg").textContent="Скопіюй виділений код"}};
+$("imp").onclick=()=>{try{const raw=$("code").value.trim();if(!raw.startsWith("B2:"))throw 0;const d=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(raw.slice(3).replace(/\s/g,"")),c=>c.charCodeAt(0))));
+ for(const k of ["plan","ans","done","essay","know","chk"])if(!d[k]||typeof d[k]!=="object")throw 0;if(!TASKS[d.task])throw 0;
+ localStorage.setItem(K,JSON.stringify(d));location.reload()}catch(e){$("cmsg").textContent="Код неповний або пошкоджений. Твій прогрес не змінено."}};
+navigator.storage?.persist?.().catch(()=>{});if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+drawPlan();drawTask();tick();next();route();addEventListener("hashchange",route)};
+const h=window.claude?.hot;h?.ready?h.ready(boot):boot(h?.data);
+}
+</script></body></html>
